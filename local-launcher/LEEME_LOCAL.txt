@@ -1,0 +1,25 @@
+========================================================
+  CALDAS: ZONA SUR - EDICION LOCAL (SIN RATE EXCEEDED)
+========================================================
+
+COMO JUGAR AL INSTANTE (Windows):
+1. Descomprime caldas-zona-sur-app.zip en una carpeta (ejemplo: C:\CaldasZonaSur).
+2. (Opcional, para musica de radio) Descomprime los packs de radio dentro
+   de esa misma carpeta para que quede:
+      C:\CaldasZonaSur\Radio\emisora1\...
+      C:\CaldasZonaSur\Radio\emisora3\...
+3. Asegurate de tener Node.js LTS instalado (https://nodejs.org/).
+4. Haz doble clic en JUGAR_CALDAS.bat.
+   Se abrira una ventana dedicada del juego sin barras del navegador y sin limites.
+
+En macOS / Linux:
+   chmod +x jugar_caldas.sh && ./jugar_caldas.sh
+
+QUIERES UN ARCHIVO .EXE PORTABLE DE ESCRITORIO?
+   Haz doble clic en CREAR_EXE_DESKTOP.bat (genera un .exe portable en desktop\dist).
+
+QUIERES SEGUIR DESARROLLANDO EL CODIGO?
+   Toda la carpeta src/ y server.ts vienen incluidas:
+   npm install
+   npm run build
+   npm run dev

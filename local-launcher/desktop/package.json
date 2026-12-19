@@ -1,0 +1,29 @@
+{
+  "name": "caldas-zona-sur-desktop",
+  "version": "1.0.0",
+  "description": "Caldas: Zona Sur - Ejecutable local",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:exe": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.caldas.zonasur",
+    "productName": "Caldas Zona Sur",
+    "files": [
+      "main.cjs",
+      "../iniciar-local.mjs",
+      "../dist/**/*",
+      "../Radio/**/*"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0"
+  }
+}
